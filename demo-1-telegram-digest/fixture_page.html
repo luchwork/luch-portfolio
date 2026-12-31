@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Telegram News – Telegram</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta http-equiv="X-UA-Compatible"
+     content="IE=edge" />
+    <meta name="MobileOptimized" content="176" />
+    <meta name="HandheldFriendly" content="True" />
+    
+<meta property="og:title" content="Telegram News">
+<meta property="og:image" content="https://cdn1.telesco.pe/file/I1ZGYzAfApCHk7R11Ec-Gr1oeqfkI1HLnfetRsnA6bme4omOhH83WhJXbeU7GJF_QZmUi7diqMU80o42psJLjs5NAShRNvpD2P30f_wzNdsQRlkCIe--YSquMOa4xVoibHm0Oyk5LVnhbfagn8knHIjuOujBARCBKG8fMAISkNH_ove6-_Gz96FNoKdDZbs9ooozoI9foPfTJsrmwaSDPJ5e1s8Yinh2OrBTQplJFoa1pU72lZkwUKbBZQjsNfKbmSoIyW2dz5ewRsWWQ_Lsz6Rco---NsCWwJZ-bYwiLvs5eGGXeQ2_7_3Xi2TCUxc6FNwkYwBh955IoWBXjcMo6w.jpg">
+<meta property="og:site_name" content="Telegram">
+<meta property="og:description" content="The official Telegram on Telegram. Much recursion. Very Telegram. Wow.">
+
+<meta property="twitter:title" content="Telegram News">
+<meta property="twitter:image" content="https://cdn1.telesco.pe/file/I1ZGYzAfApCHk7R11Ec-Gr1oeqfkI1HLnfetRsnA6bme4omOhH83WhJXbeU7GJF_QZmUi7diqMU80o42psJLjs5NAShRNvpD2P30f_wzNdsQRlkCIe--YSquMOa4xVoibHm0Oyk5LVnhbfagn8knHIjuOujBARCBKG8fMAISkNH_ove6-_Gz96FNoKdDZbs9ooozoI9foPfTJsrmwaSDPJ5e1s8Yinh2OrBTQplJFoa1pU72lZkwUKbBZQjsNfKbmSoIyW2dz5ewRsWWQ_Lsz6Rco---NsCWwJZ-bYwiLvs5eGGXeQ2_7_3Xi2TCUxc6FNwkYwBh955IoWBXjcMo6w.jpg">
+<meta property="twitter:site" content="@Telegram">
+
+<meta property="al:ios:app_store_id" content="686449807">
+<meta property="al:ios:app_name" content="Telegram Messenger">
+<meta property="al:ios:url" content="tg://resolve?domain=telegram">
+
+<meta property="al:android:url" content="tg://resolve?domain=telegram">
+<meta property="al:android:app_name" content="Telegram">
+<meta property="al:android:package" content="org.telegram.messenger">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@Telegram">
+<meta name="twitter:description" content="The official Telegram on Telegram. Much recursion. Very Telegram. Wow.
+">
+
+    <link rel="prev" href="/s/telegram?before=441">
+<link rel="canonical" href="/s/telegram?before=461">
+
+    <script>window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches&&document.documentElement&&document.documentElement.classList&&document.documentElement.classList.add('theme_dark');</script>
+    <link rel="icon" type="image/svg+xml" href="//telegram.org/img/website_icon.svg?4">
+<link rel="apple-touch-icon" sizes="180x180" href="//telegram.org/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="//telegram.org/img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="//telegram.org/img/favicon-16x16.png">
+<link rel="alternate icon" href="//telegram.org/img/favicon.ico" type="image/x-icon" />
+    <link href="//telegram.org/css/font-roboto.css?1" rel="stylesheet" type="text/css">
+    <link href="//telegram.org/css/widget-frame.css?75" rel="stylesheet" media="screen">
+    <link href="//telegram.org/css/telegram-web.css?39" rel="stylesheet" media="screen">
+    <script>TBaseUrl='/';</script>
+    <style>        .user-color-12 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #3391d4 0px, #3391d4 5px, #7dd3f0 5px, #7dd3f0 10px);
+          --user-accent-color: #3391d4;
+          --user-background: #3391d41f;
+        }        .user-color-10 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #27a910 0px, #27a910 5px, #a7dc57 5px, #a7dc57 10px);
+          --user-accent-color: #27a910;
+          --user-background: #27a9101f;
+        }        .user-color-8 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #e0802b 0px, #e0802b 5px, #fac534 5px, #fac534 10px);
+          --user-accent-color: #e0802b;
+          --user-background: #e0802b1f;
+        }        .user-color-7 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #e15052 0px, #e15052 5px, #f9ae63 5px, #f9ae63 10px);
+          --user-accent-color: #e15052;
+          --user-background: #e150521f;
+        }        .user-color-9 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #a05ff3 0px, #a05ff3 5px, #f48fff 5px, #f48fff 10px);
+          --user-accent-color: #a05ff3;
+          --user-background: #a05ff31f;
+        }        .user-color-11 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #27acce 0px, #27acce 5px, #82e8d6 5px, #82e8d6 10px);
+          --user-accent-color: #27acce;
+          --user-background: #27acce1f;
+        }        .user-color-13 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #dd4371 0px, #dd4371 5px, #ffbe9f 5px, #ffbe9f 10px);
+          --user-accent-color: #dd4371;
+          --user-background: #dd43711f;
+        }        .user-color-14 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #247bed 0px, #247bed 5px, #f04856 5px, #f04856 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #247bed;
+          --user-background: #247bed1f;
+        }        .user-color-15 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #d67722 0px, #d67722 5px, #1ea011 5px, #1ea011 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #d67722;
+          --user-background: #d677221f;
+        }        .user-color-16 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #179e42 0px, #179e42 5px, #e84a3f 5px, #e84a3f 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #179e42;
+          --user-background: #179e421f;
+        }        .user-color-17 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #2894af 0px, #2894af 5px, #6fc456 5px, #6fc456 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #2894af;
+          --user-background: #2894af1f;
+        }        .user-color-18 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #0c9ab3 0px, #0c9ab3 5px, #ffad95 5px, #ffad95 10px, #ffe6b5 10px, #ffe6b5 15px);
+          --user-accent-color: #0c9ab3;
+          --user-background: #0c9ab31f;
+        }        .user-color-19 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #7757d6 0px, #7757d6 5px, #f79610 5px, #f79610 10px, #ffde8e 10px, #ffde8e 15px);
+          --user-accent-color: #7757d6;
+          --user-background: #7757d61f;
+        }        .user-color-20 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #1585cf 0px, #1585cf 5px, #f2ab1d 5px, #f2ab1d 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #1585cf;
+          --user-background: #1585cf1f;
+        }        body.dark .user-color-12, html.theme_dark .user-color-12 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #52bfff 0px, #52bfff 5px, #0b5494 5px, #0b5494 10px);
+          --user-accent-color: #52bfff;
+          --user-background: #52bfff1f;
+        }        body.dark .user-color-10, html.theme_dark .user-color-10 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #a7eb6e 0px, #a7eb6e 5px, #167e2d 5px, #167e2d 10px);
+          --user-accent-color: #a7eb6e;
+          --user-background: #a7eb6e1f;
+        }        body.dark .user-color-8, html.theme_dark .user-color-8 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #ecb04e 0px, #ecb04e 5px, #c35714 5px, #c35714 10px);
+          --user-accent-color: #ecb04e;
+          --user-background: #ecb04e1f;
+        }        body.dark .user-color-7, html.theme_dark .user-color-7 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #ff9380 0px, #ff9380 5px, #992f37 5px, #992f37 10px);
+          --user-accent-color: #ff9380;
+          --user-background: #ff93801f;
+        }        body.dark .user-color-9, html.theme_dark .user-color-9 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #c697ff 0px, #c697ff 5px, #5e31c8 5px, #5e31c8 10px);
+          --user-accent-color: #c697ff;
+          --user-background: #c697ff1f;
+        }        body.dark .user-color-11, html.theme_dark .user-color-11 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #40d8d0 0px, #40d8d0 5px, #045c7f 5px, #045c7f 10px);
+          --user-accent-color: #40d8d0;
+          --user-background: #40d8d01f;
+        }        body.dark .user-color-13, html.theme_dark .user-color-13 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #ff86a6 0px, #ff86a6 5px, #8e366e 5px, #8e366e 10px);
+          --user-accent-color: #ff86a6;
+          --user-background: #ff86a61f;
+        }        body.dark .user-color-14, html.theme_dark .user-color-14 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #3fa2fe 0px, #3fa2fe 5px, #e5424f 5px, #e5424f 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #3fa2fe;
+          --user-background: #3fa2fe1f;
+        }        body.dark .user-color-15, html.theme_dark .user-color-15 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #ff905e 0px, #ff905e 5px, #32a527 5px, #32a527 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #ff905e;
+          --user-background: #ff905e1f;
+        }        body.dark .user-color-16, html.theme_dark .user-color-16 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #66d364 0px, #66d364 5px, #d5444f 5px, #d5444f 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #66d364;
+          --user-background: #66d3641f;
+        }        body.dark .user-color-17, html.theme_dark .user-color-17 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #22bce2 0px, #22bce2 5px, #3da240 5px, #3da240 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #22bce2;
+          --user-background: #22bce21f;
+        }        body.dark .user-color-18, html.theme_dark .user-color-18 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #22bce2 0px, #22bce2 5px, #ff9778 5px, #ff9778 10px, #ffda6b 10px, #ffda6b 15px);
+          --user-accent-color: #22bce2;
+          --user-background: #22bce21f;
+        }        body.dark .user-color-19, html.theme_dark .user-color-19 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #9791ff 0px, #9791ff 5px, #f2731d 5px, #f2731d 10px, #ffdb59 10px, #ffdb59 15px);
+          --user-accent-color: #9791ff;
+          --user-background: #9791ff1f;
+        }        body.dark .user-color-20, html.theme_dark .user-color-20 {
+          --user-line-gradient: repeating-linear-gradient(-45deg, #3da6eb 0px, #3da6eb 5px, #eea51d 5px, #eea51d 10px, #ffffff 10px, #ffffff 15px);
+          --user-accent-color: #3da6eb;
+          --user-background: #3da6eb1f;
+        }.user-color-6, .user-color-4, .user-color-2, .user-color-0, .user-color-1, .user-color-3, .user-color-5,   .user-color-default {
+    --user-accent-color: var(--accent-color);
+    --user-accent-background: var(--accent-background);
+    --user-line-gradient: linear-gradient(45deg, var(--accent-color), var(--accent-color));
+  }</style>
+  </head>
+  <body class="widget_frame_base tgme_webpreview emoji_image thin_box_shadow tme_mode no_transitions">
+    <div class="tgme_background_wrap">
+      <canvas id="tgme_background" class="tgme_background" width="50" height="50" data-colors="dbddbb,6ba587,d5d88d,88b884"></canvas>
+      <div class="tgme_background_pattern"></div>
+    </div>
+    <header class="tgme_header search_collapsed">
+  <div class="tgme_container">
+    <div class="tgme_header_search">
+      <form class="tgme_header_search_form" action="/s/telegram">
+        <svg class="tgme_header_search_form_icon" width="20" height="20" viewBox="0 0 20 20"><g fill="none" stroke="#7D7F81" stroke-width="1.4"><circle cx="9" cy="9" r="6"></circle><path d="M13.5,13.5 L17,17" stroke-linecap="round"></path></g></svg>
+        <input class="tgme_header_search_form_input js-header_search" placeholder="Search" name="q" autocomplete="off" value="" />
+        <a href="/s/telegram" class="tgme_header_search_form_clear"><svg class="tgme_action_button_icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" width="20" height="20"><g class="icon_body" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#000000" stroke-width="1.5"><path d="M6 14l8-8m0 8L6 6" stroke-dasharray="0,11.314" stroke-dashoffset="5.657"/><path d="M26 14l8-8m0 8l-8-8" stroke-dasharray="0.371,10.943" stroke-dashoffset="5.842"/><path d="M46 14l8-8m0 8l-8-8" stroke-dasharray="1.982,9.332" stroke-dashoffset="6.647756"/><path d="M66 14l8-8m0 8l-8-8" stroke-dasharray="5.173,6.14" stroke-dashoffset="8.243"/><path d="M86 14l8-8m0 8l-8-8" stroke-dasharray="7.866,3.448" stroke-dashoffset="9.59"/><path d="M106 14l8-8m0 8l-8-8" stroke-dasharray="9.471,1.843" stroke-dashoffset="10.392"/><path d="M126 14l8-8m0 8l-8-8" stroke-dasharray="10.417,0.896" stroke-dashoffset="10.866"/><path d="M146 14l8-8m0 8l-8-8" stroke-dasharray="10.961,0.353" stroke-dashoffset="11.137"/><path d="M166 14l8-8m0 8l-8-8" stroke-dasharray="11.234,0.08" stroke-dashoffset="11.274"/><path d="M186 14l8-8m0 8l-8-8"/></g></svg></a>
+      </form>
+    </div>
+    <div class="tgme_header_right_column">
+      <section class="tgme_right_column">
+        <div class="tgme_channel_info">
+          <div class="tgme_channel_info_header">
+            <i class="tgme_page_photo_image bgcolor4" data-content="TN"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i>
+            <div class="tgme_channel_info_header_title_wrap">
+              <div class="tgme_channel_info_header_title"><span dir="auto">Telegram News</span></div>
+              <div class="tgme_channel_info_header_labels"><i class="verified-icon"> ✔</i></div>
+            </div>
+            <div class="tgme_channel_info_header_username"><a href="https://t.me/telegram">@telegram</a></div>
+          </div>
+          <div class="tgme_channel_info_counters"><div class="tgme_channel_info_counter"><span class="counter_value">8.87M</span> <span class="counter_type">subscribers</span></div><div class="tgme_channel_info_counter"><span class="counter_value">16</span> <span class="counter_type">photos</span></div><div class="tgme_channel_info_counter"><span class="counter_value">228</span> <span class="counter_type">videos</span></div><div class="tgme_channel_info_counter"><span class="counter_value">378</span> <span class="counter_type">links</span></div></div>
+          <div class="tgme_channel_info_description">The official Telegram on Telegram. Much recursion. Very Telegram. Wow.</div>
+          <a class="tgme_channel_download_telegram" href="//telegram.org/dl?tme=416eae1709c97ba355_2888569439108174819">
+            <svg class="tgme_channel_download_telegram_icon" width="21px" height="18px" viewBox="0 0 21 18"><g fill="none"><path fill="#ffffff" d="M0.554,7.092 L19.117,0.078 C19.737,-0.156 20.429,0.156 20.663,0.776 C20.745,0.994 20.763,1.23 20.713,1.457 L17.513,16.059 C17.351,16.799 16.62,17.268 15.88,17.105 C15.696,17.065 15.523,16.987 15.37,16.877 L8.997,12.271 C8.614,11.994 8.527,11.458 8.805,11.074 C8.835,11.033 8.869,10.994 8.905,10.958 L15.458,4.661 C15.594,4.53 15.598,4.313 15.467,4.176 C15.354,4.059 15.174,4.037 15.036,4.125 L6.104,9.795 C5.575,10.131 4.922,10.207 4.329,10.002 L0.577,8.704 C0.13,8.55 -0.107,8.061 0.047,7.614 C0.131,7.374 0.316,7.182 0.554,7.092 Z"></path></g></svg>Download Telegram
+          </a>
+          <div class="tgme_footer">
+            <div class="tgme_footer_column">
+              <h5><a href="//telegram.org/faq">About</a></h5>
+            </div>
+            <div class="tgme_footer_column">
+              <h5><a href="//telegram.org/blog">Blog</a></h5>
+            </div>
+            <div class="tgme_footer_column">
+              <h5><a href="//telegram.org/apps">Apps</a></h5>
+            </div>
+            <div class="tgme_footer_column">
+              <h5><a href="//core.telegram.org/">Platform</a></h5>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div class="tgme_header_info">
+      <a class="tgme_channel_join_telegram" href="//telegram.org/dl?tme=416eae1709c97ba355_2888569439108174819">
+        <svg class="tgme_channel_join_telegram_icon" width="19px" height="16px" viewBox="0 0 19 16"><g fill="none"><path fill="#ffffff" d="M0.465,6.638 L17.511,0.073 C18.078,-0.145 18.714,0.137 18.932,0.704 C19.009,0.903 19.026,1.121 18.981,1.33 L16.042,15.001 C15.896,15.679 15.228,16.111 14.549,15.965 C14.375,15.928 14.211,15.854 14.068,15.748 L8.223,11.443 C7.874,11.185 7.799,10.694 8.057,10.345 C8.082,10.311 8.109,10.279 8.139,10.249 L14.191,4.322 C14.315,4.201 14.317,4.002 14.195,3.878 C14.091,3.771 13.926,3.753 13.8,3.834 L5.602,9.138 C5.112,9.456 4.502,9.528 3.952,9.333 L0.486,8.112 C0.077,7.967 -0.138,7.519 0.007,7.11 C0.083,6.893 0.25,6.721 0.465,6.638 Z"></path></g></svg>Join
+      </a>
+      <a class="tgme_header_link" href="https://t.me/telegram">
+        <i class="tgme_page_photo_image bgcolor4" data-content="TN"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i>
+        <div class="tgme_header_title_wrap">
+          <div class="tgme_header_title"><span dir="auto">Telegram News</span></div>
+          <div class="tgme_header_labels"><i class="verified-icon"> ✔</i></div>
+        </div>
+        <div class="tgme_header_counter">8.87M subscribers</div>
+      </a>
+    </div>
+  </div>
+</header>
+<main class="tgme_main" data-url="/telegram">
+  <div class="tgme_container">
+    <section class="tgme_channel_history js-message_history">
+      <div class="tgme_widget_message_centered js-messages_more_wrap"><a href="/s/telegram?before=441" class="tme_messages_more js-messages_more" data-before="441"></a></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/441" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDQxLCJ0IjoxNzk4NzE3NjM3LCJoIjoiM2I3MGNmZmNhYjFiZGVhMWVkIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<a class="tgme_widget_message_video_player js-message_video_player" href="https://t.me/telegram/441"><i class="tgme_widget_message_video_thumb" style="background-image:url('https://cdn1.telesco.pe/file/U5i3PXk4RjIO1A4QLFph3gypVerY4d5DuSEw2xudqAHmwteKvXAq192dM23rKbPRoaW-YsM712282e_3Jyz8VdaPsZ6bXnwc7vr5QEcckix-SWa_byXKAtiw6ZcxXIlwJsN1YLrx1Ab7vtszF_ZevUUgXoVCO-I6_B9elSESyUKKzWnxYCY7EXcYv0NCkAkjNbscPs7rRc3VOGxMg4YyHLyOOUAel8DY_2-esWEqG1kMc7gaCdduUXITTBOZz59FxfX-4QP1PpaBNEpnvueaik2ImNlFal9lozAjqh6j_pvFnCYExsaYRM9LpHsY67yMRtSNQHW1Qu4tBzndHwG-cg')"></i>
+
+<div class="tgme_widget_message_video_wrap" style="width:1920px;padding-top:100%">
+  <video src="https://cdn1.telesco.pe/file/c01503a63e.mp4?token=Wdt6TMlV_k2gnSrsRmvVHDO7KLt5LpDohazc-RfBwRbJNgixhnRsfsvy-i8_EnzQxpRjZyeRTaBtBME7An7BP3mZyXHF1-B754myFiDUDGemWPeMvaOa-EkaTwMdHbaA3MqN8y6OjXRvR4XmKIdkItc-s0_vewFfe4_bZ-ldpk4J-3ZmQS6hv93aiZCfvNECqxm3Ejy8AJqs8LXWq8SbYnECInEvpN197zkd8sAatM_TYMsSN7FeocZX5toPhdDdLsgZLR_pVYR80CKGvgEMoo3frA6qZ056OTxOcTsiPflkT8EAHHjtEM8_QOxIGZOxJ55_qtTYQiX3iGCUuVNk4g" class="tgme_widget_message_video js-message_video" width="100%" height="100%"></video>
+</div>
+<div class="message_video_play js-message_video_play"></div>
+<time class="message_video_duration js-message_video_duration">0:06</time>
+<div class="message_media_not_supported_wrap">
+  <div class="message_media_not_supported">
+    <div class="message_media_not_supported_label">This media is not supported in your browser</div>
+    <span class="message_media_view_in_telegram">VIEW IN TELEGRAM</span>
+  </div>
+</div></a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Bot-to-Bot Communication.</b> Bots are now able to respond to <b>other bots</b>, not just users.<br/><br/>AI enthusiasts can utilize this to create <b>custom workflows</b> with <b>autonomous agents</b>.<br/><br/>May Features<br/><a href="https://t.me/telegram/440" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">1</a> • <b>2</b> •&nbsp;<a href="https://t.me/telegram/442" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">3</a> • <a href="https://t.me/telegram/443" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">4</a> •&nbsp;<a href="https://t.me/telegram/444" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">5</a> •&nbsp;<a href="https://t.me/telegram/445" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">More</a></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">1.91M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/441"><time datetime="2026-05-14T16:08:31+00:00" class="time">16:08</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/442" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDQyLCJ0IjoxNzk4NzE3NjM3LCJoIjoiOTFjYTY0YzY2ZjZmMGZlMWMwIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<a class="tgme_widget_message_video_player js-message_video_player" href="https://t.me/telegram/442"><i class="tgme_widget_message_video_thumb" style="background-image:url('https://cdn1.telesco.pe/file/SSzXpc4F3CKYrGckLYWBWGH_SVNfkfUpqOApegfQudeGoKxvutnyUudiz0udn80sRLbb9tj3AKrA0lf3KkXVzI_WoPQHiDO9JSnVcPdS9Bi-N50zgrGboScXCQJS-fi14pLXiyENxNtOnNDmjaLWS_rqcT1ZeIg8BYXkNtAkZRCJmt0uPbeZkeREHBr3ZwTVg18UU1SLqC8zlCy5N8wYx4TLi1UKEU3G5GQgkwqIxRu_spxhUyk0pty0qtmHfUTNBXvK3BGNl2gk1VEhQij7QA-gDJ5ufW4yDatOgpiyhLPJB0AS7iAGe_EtQoQPxDH5hdjh84y4GSXWYUcSwyK0Ag')"></i>
+
+<div class="tgme_widget_message_video_wrap" style="width:1920px;padding-top:100%">
+  <video src="https://cdn1.telesco.pe/file/eb82a15bbc.mp4?token=XMl383F5ubmwpkzf-1XErYFneLyyH3GbFkZeRXGnNLtRuHhzQV2_g4O9baLyEatml2QD6eoOLGwKIa86TzNh8Z-1YTBEyoZNCiQhnRmQMua2gKQi7iYbUca0tjN3pxkeICiJvU9pci1d2yg3aZZ5jtrzFVKq_VUbgd6CQxvswl51jWANbp6YRsiXDnAD2Crg6sqS9LsSowQVMQ-vuYcjLV2SJL8qF3ls6WpCUQZ365Z6qnne9MxOGNDvvZzs9HbxlT5dXcVch-ibkeatU0Nujso8IDdrEbZfYuBVsJDhq4Ho3KTYa_tX25Tbrj20nBVTLCABBaCuEsFsbXqQVU7mww" class="tgme_widget_message_video js-message_video" width="100%" height="100%"></video>
+</div>
+<div class="message_video_play js-message_video_play"></div>
+<time class="message_video_duration js-message_video_duration">0:09</time>
+<div class="message_media_not_supported_wrap">
+  <div class="message_media_not_supported">
+    <div class="message_media_not_supported_label">This media is not supported in your browser</div>
+    <span class="message_media_view_in_telegram">VIEW IN TELEGRAM</span>
+  </div>
+</div></a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Chat Automation in Profiles.</b> Every Telegram user can now <b>connect a bot </b>to their profile – and let it <b>respond to messages</b> on their behalf.<br/><br/>May Features<br/><a href="https://t.me/telegram/440" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">1</a> • <a href="https://t.me/telegram/441" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">2</a> •&nbsp;<b>3</b> • <a href="https://t.me/telegram/443" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">4</a> •&nbsp;<a href="https://t.me/telegram/444" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">5</a> •&nbsp;<a href="https://t.me/telegram/445" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">More</a></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">1.44M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/442"><time datetime="2026-05-14T16:08:52+00:00" class="time">16:08</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/443" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDQzLCJ0IjoxNzk4NzE3NjM3LCJoIjoiZjhkYmYyZWI5MGU2N2VjODJkIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<a class="tgme_widget_message_video_player js-message_video_player" href="https://t.me/telegram/443"><i class="tgme_widget_message_video_thumb" style="background-image:url('https://cdn1.telesco.pe/file/AyEBr5_z7B6Oym_MByN3pGOzHRgdTwHNeJw3y-CEszpa_uAbwsn7g2mEY5vm1kk5WAyx7hmNdOCLDhB7g7prpJqPCdkZz5NDyuvgsbDB1b6MmwHFwr6fIoQsxeRyE5sn_4SkBeaqW1PWbTrhJ7zaOQGm44MYkAba5jpqCbe1yVs15-Xukv0dfD6VM0uf7TZ9aPp1xNdImkyHTsY-YXS1_fpC5OSuCAi0fUye7I9Lia2JxMwg2qh_0ssOLXEUoDVOXYmvgL3dy4QCOwSKUojwCl36NweBvmWTa95lQDWeZ-Y_3Gpz5MLU8AjJPMxvqXX1h3nN7tJhDDenrhNDPRK6MQ')"></i>
+
+<div class="tgme_widget_message_video_wrap" style="width:1920px;padding-top:100%">
+  <video src="https://cdn1.telesco.pe/file/7fde212b67.mp4?token=OnMKUjEomZxa0bG-ulPdun-wK0uCyWsRdKJcDCkTjoPhusgT5t7o7NsDDbavcpQxU1d4fZkqXFjstfc7LbCKVIeHsiZG8dPfjGgrkFjs8yRFyPUMxpz9ofSDL3ji2V9EMDuiE2vrPm94pwGd8UDeeKqkeWToykvBk-j8G1jCqLupUOSlpwP-uEKERmyu0YUdg2rEhxV-UvQ2msLwMMzzxvH8wal1V1j9bwq9KofPaPrC-FHebH4W47kn7KxyODoXoD-SjTTZeg0qZdeDnd15U9qmVJtIAHvYCAW4Mms-R1ai-4GHtdVwcNijWlVvXke9CSUedhuPYzPlCvw60bT1Bw" class="tgme_widget_message_video js-message_video" width="100%" height="100%"></video>
+</div>
+<div class="message_video_play js-message_video_play"></div>
+<time class="message_video_duration js-message_video_duration">0:16</time>
+<div class="message_media_not_supported_wrap">
+  <div class="message_media_not_supported">
+    <div class="message_media_not_supported_label">This media is not supported in your browser</div>
+    <span class="message_media_view_in_telegram">VIEW IN TELEGRAM</span>
+  </div>
+</div></a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Custom AI Styles.</b> The <a href="https://t.me/telegram/435" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">text editor</a> allows anyone to use <b>their own prompts</b> to build <b>unique styles</b>.<br/><br/>Each custom style has a <b>shareable link</b> so others users can add it to their editor.<br/><br/>May Features<br/><a href="https://t.me/telegram/440" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">1</a> • <a href="https://t.me/telegram/441" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">2</a> •&nbsp;<a href="https://t.me/telegram/442" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">3</a> • <b>4</b> •&nbsp;<a href="https://t.me/telegram/444" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">5</a> •&nbsp;<a href="https://t.me/telegram/445" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">More</a></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">1.91M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/443"><time datetime="2026-05-14T16:09:19+00:00" class="time">16:09</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/444" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDQ0LCJ0IjoxNzk4NzE3NjM3LCJoIjoiYTMyZDY5N2IxZjk5ODZiOTNmIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<a class="tgme_widget_message_video_player js-message_video_player" href="https://t.me/telegram/444"><i class="tgme_widget_message_video_thumb" style="background-image:url('https://cdn1.telesco.pe/file/UoSeCz0MgIr4O2iSxANBf-rsbZBr_4uBcozqwpuh3Sg9owRZe_OxpDmQMiSTPWzZwSpcJ9i9ruEo5txR9J7qrhqmt-esoOD8m-zb5SQXLBN694mmyncAFo1U44E5iBhlMeZrAfxwYxqVKZv9QXSwX3KKHkopppPYAOiElov7hxTxiiMuiI2XkEqM93kgoWhmkyt9rnCd2LGaaeqM2fhU6WwelTe1wea5cE08YeOJzqK6i9U9hZ-AoyXz6Sj12t99bAil6i-G84DzxY7IXPEnpUnNXcb3lOlz8wCfxRkY8ZweZhWEbEEaGEINCF1men842kzqQZ6sJg-SD9Vn55axtQ')"></i>
+
+<div class="tgme_widget_message_video_wrap" style="width:1920px;padding-top:100%">
+  <video src="https://cdn1.telesco.pe/file/0273105fd2.mp4?token=htFvmGYMS1ODS-kChu01k2Kt0h3VvC7Gz1V9_6f6FInaTzIalulOVdAPA-oCAfKXjepoHFCg9Yr3EeJHL3mG5keEKa3faXaovCbBCMXoCL3zOj1AODgT__7vnYnfXVzB2PdtARPXJ-gnAbScgyMTgX4EUW4Uk0YHm5WAFx1kcjtZvwbnyf5yxARgSlO7_jOx5E2Fq5cWsPuYFWH_feJmruwem_6u8yPpxxKr47iebP-n-IXnOsR3q4V5DxDuIMKuie1mIT7A2TYotFcTOjzbnHnodGxOeOM6EJYoYh1YXsGmm5yexKtuEFbh-XBasBZfDsWoZZ_fScFWndjaZY_fBw" class="tgme_widget_message_video js-message_video" width="100%" height="100%"></video>
+</div>
+<div class="message_video_play js-message_video_play"></div>
+<time class="message_video_duration js-message_video_duration">0:14</time>
+<div class="message_media_not_supported_wrap">
+  <div class="message_media_not_supported">
+    <div class="message_media_not_supported_label">This media is not supported in your browser</div>
+    <span class="message_media_view_in_telegram">VIEW IN TELEGRAM</span>
+  </div>
+</div></a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Expanded Emoji and Sticker Search.</b> Over <b>100 million</b> emoji and stickers can now be found via the <b>search function</b> in the sticker panel.<br/><br/>May Features<br/><a href="https://t.me/telegram/440" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">1</a> • <a href="https://t.me/telegram/441" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">2</a> •&nbsp;<a href="https://t.me/telegram/442" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">3</a> • <a href="https://t.me/telegram/443" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">4</a> •&nbsp;<b>5</b> •&nbsp;<a href="https://t.me/telegram/445" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">More</a></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">2.22M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/444"><time datetime="2026-05-14T16:09:39+00:00" class="time">16:09</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/445" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDQ1LCJ0IjoxNzk4NzE3NjM3LCJoIjoiMzlmNzEwZGEyZjBiZTMzN2IxIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<div class="tgme_widget_message_text js-message_text" dir="auto">For all the features from this update, like <b>statistics</b> and <b>custom limits</b> for polls, <b>streaming text</b> for bots, <b>silent scheduled messages</b> and more –&nbsp;check out the full blog:<br/><a href="https://telegram.org/blog/ai-bot-revolution-11-new-features" target="_blank" rel="noopener">https://telegram.org/blog/ai-bot-revolution-11-new-features</a><br/><br/>May Features<br/><a href="https://t.me/telegram/440" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">1</a> • <a href="https://t.me/telegram/441" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">2</a> •&nbsp;<a href="https://t.me/telegram/442" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">3</a> • <a href="https://t.me/telegram/443" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">4</a> •&nbsp;<a href="https://t.me/telegram/444" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">5</a> •&nbsp;<b>More</b></div><a class="tgme_widget_message_link_preview" href="https://telegram.org/blog/ai-bot-revolution-11-new-features">
+  
+  <div class="link_preview_site_name accent_color" dir="auto">Telegram</div>
+  <i class="link_preview_image" style="background-image:url('https://cdn4.telesco.pe/file/SZQSgIM24ILcdeSjSjEZ2IdNLo8TII8sXRlgbbY3oC7WZLcZBzMFg2vVeiDhGehHd3mSEm9CPLkBQRd6YPHgbcuuN9rKBVjFAakYY6f3VMEnoGyluRoE5G-fsyLQhFAcTDVcDu-kcfXr0QXCKUQ8Jyoa5_gOvNKMGUzdIQDjZ5HpCyGTP9NXTA7m8VKAgxCtlA9wfQJPnL8dtKMjCA1p1DICkABK2lNyBokuMglTEu_vjgJso9u2KiqGqNkfPij_M6VT77jYUc3Rj2GAg4u_tnLyZWKwgcVGi2d-vKfHQqpJ2Q7GHBUmMrofDFrWuow49kd1UXNug8G2mnYFsG97mQ.jpg');padding-top:65.875%"></i>
+  <div class="link_preview_title" dir="auto">Guest AI Bots, Bot-to-Bot Chats, Chat Automation, Custom AI Styles, 100M+ Emoji &amp; Sticker Search and Much More</div>
+  <div class="link_preview_description" dir="auto">Telegram adds over 10 new features, including ways for users to access AI services from any chat, automate their inbox with bots, create custom styles in the AI text editor, set limits and view statistics for polls — and much more.</div>
+</a>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">3.36M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/445"><time datetime="2026-05-14T16:09:50+00:00" class="time">16:09</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/446" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDQ2LCJ0IjoxNzk4NzE3NjM3LCJoIjoiMGY0NWYzZjk2OWRhNjRlYzk4In0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<a class="tgme_widget_message_video_player js-message_video_player" href="https://t.me/telegram/446"><i class="tgme_widget_message_video_thumb" style="background-image:url('https://cdn1.telesco.pe/file/vHNY1-s6FCyIDDjjGVBURnvhzIBGTcmqWN7WfrspCBxk8STk4Fg7JrHsBbh5ffBhxNJ5idrtWmOO_ro48psEtlIwXJMgqZb_H5isTXCv0Ydu2fsukhm0e7lnX68J87bCD66MY-vYFdE6KFl2rFZD6GZjU0KiId7TLPYVsRkRmkHW8gUNe5w3e_8_y-bCZUcYjLRYklHIPNmkBuh_sY8uCldA3vINi1uerw_CrEMOzoXI14pIIRthHec5g-mONRJjoxC5OPA5PQgmEKqrVPQ8-lExoFi4tOxUt0qo-IM4tWlnX8REjo3KYc_27ltoWgy_U_nGjMCFJEsEbhnGpffukQ')"></i>
+
+<div class="tgme_widget_message_video_wrap" style="width:1920px;padding-top:100%">
+  <video src="https://cdn1.telesco.pe/file/c71750f6fa.mp4?token=GzF8WOyE4kLofRlTSfvsghWhBbwyxRRuJdX_qMsCkRxyazTawGd3C13SZpq7carvDIKq0lsXKLhfeNGlfbshcVgRBeD_Yinpx9hfKOMi6XuB5I-Gs8awxAzyttqEjL3H9ivkHlKJ6bcjrF1J2rrsdXtOta_tcIwGofiuoV0rAgKoAd63iF_ALgfgk28_s5ExuXoWqnDJYGCuiEDos2zHW0DrK1fogHGXSmNbzczh14256tN1OSQpA2VvbqkbqTHKdUaCJg3iBRKG4F--bCIIIvh9Rqx3zbZVpPWnAaNsDzgzS1U5GBl_93rFG-1uZAS4rkkIrZr_ehzl_Yns9O2Mzg" class="tgme_widget_message_video js-message_video" width="100%" height="100%"></video>
+</div>
+<div class="message_video_play js-message_video_play"></div>
+<time class="message_video_duration js-message_video_duration">0:13</time>
+<div class="message_media_not_supported_wrap">
+  <div class="message_media_not_supported">
+    <div class="message_media_not_supported_label">This media is not supported in your browser</div>
+    <span class="message_media_view_in_telegram">VIEW IN TELEGRAM</span>
+  </div>
+</div></a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Watch Apps.</b> Telegram is now available on <b>Apple and Android smartwatches</b>.<br/><br/>Send messages, manage your chats and more <b>without your phone nearby</b>.<br/><br/>June Features<br/><b>1</b> •&nbsp;<a href="https://t.me/telegram/447" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">2</a> •&nbsp;<a href="https://t.me/telegram/448" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">3</a> • <a href="https://t.me/telegram/449" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">More</a></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">1.99M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/446"><time datetime="2026-06-18T14:34:18+00:00" class="time">14:34</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/447" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDQ3LCJ0IjoxNzk4NzE3NjM3LCJoIjoiN2UwM2ZmZTI2ZTMzN2YyMzViIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<a class="tgme_widget_message_video_player js-message_video_player" href="https://t.me/telegram/447"><i class="tgme_widget_message_video_thumb" style="background-image:url('https://cdn1.telesco.pe/file/HOgbeQLVt2r1QxXIvwHTKOwWCxpzSwCNpIH8iA6wfhmUZdVbLNXfcxHxC1i517fsXgSN483oBoxbxjHIeblxXvqA8nwd4mzaenZ5XgdrCHZ_YuHyYPb-BTFEdCRNzrnkxoKv7PWlkYNJDtWengQk_hzU5twdxHb3ULpFMm2m9NGLc5uiwt49NWswctWrnyi7drekwEz1Mhy2_OlTExql2vDTsa9ARsDV0LEW2za4NmjHwtRwuoNdv_5mqh11TyB-pY1G4z8m-Nl4gxR8gmMkVfjr4T-NoAuHy8AddDqsoSCGmTOW1ATEdNPR_G3-yiNO3LeM37zwP3xd9KXfh4D3yA')"></i>
+
+<div class="tgme_widget_message_video_wrap" style="width:1920px;padding-top:100%">
+  <video src="https://cdn1.telesco.pe/file/02d669b4f7.mp4?token=l-lsHnpG76IJKtaxB8bUu3zNxnNf3ISU_nOV1JW5cIS9IyAPxiZnwei_epDmcfQ9tQyIcHGCJ3flXpp3m4Te0F4jvpe5wJq-2WCdJiOu7Y4UcShmZIOK3Sx7Qlr4RptwfgIed-jsNYq9gMp_uJZ9QZShuQpWepdtpbI8c9f_BLl-mmyN839gQkWfoHLZz3rvrfl_dnS5aSOHVn1gpEpo-6HQoTMnKlM7gfe3jjH0fTnp6XahqSJ5T9wxZ9lQNErLEwm4PVM5KTLaaMtRfCJCyTimG0p0WC-vAUQQwrqPb0Go_tLW6hzXPxoJ0CaqYaJk60WEl3W6ahpx5mxblb3wfg" class="tgme_widget_message_video js-message_video" width="100%" height="100%"></video>
+</div>
+<div class="message_video_play js-message_video_play"></div>
+<time class="message_video_duration js-message_video_duration">0:15</time>
+<div class="message_media_not_supported_wrap">
+  <div class="message_media_not_supported">
+    <div class="message_media_not_supported_label">This media is not supported in your browser</div>
+    <span class="message_media_view_in_telegram">VIEW IN TELEGRAM</span>
+  </div>
+</div></a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Rich Text Formatting for Bots.</b> Telegram bots and AI agents now have access to <b>nearly 100 text formats</b> –&nbsp;like headers, tables, math or code formatting and more.<br/><br/>June Features<br/><a href="https://t.me/telegram/446" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">1</a> •&nbsp;<b>2</b> •&nbsp;<a href="https://t.me/telegram/448" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">3</a> • <a href="https://t.me/telegram/449" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">More</a></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">1.96M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/447"><time datetime="2026-06-18T14:35:36+00:00" class="time">14:35</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/448" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDQ4LCJ0IjoxNzk4NzE3NjM3LCJoIjoiODczOGUyNTBlMjY4NTA0NDgwIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<a class="tgme_widget_message_video_player js-message_video_player" href="https://t.me/telegram/448"><i class="tgme_widget_message_video_thumb" style="background-image:url('https://cdn1.telesco.pe/file/N9sfSPMGrjJOzk91FHZz-2GANiIXHoSaAYimLK5sJFJyE1uVn7CPDVJ0iVdaPXME0wrBlP4cXw-zsmG6QYbEkylNXX5GtwfTGNIISeyRNCaE_3dbgBDk8h1rEXLfBYfcGpVfuE84IGe6kJsICK96bneit3ofIs1KrakiJlwSquRVF3HNq22zO-bnVbVLwAulbgVN9d1ducNVKZtFygtV2b8_3bcIfCtb6hPu-M3gsSo5ajfLq0stqzDV_U5R-ylcWHViYmiyRvens8RULChjG-zU6XFxZeFnQoENLD7I72z0UV_blw0rTRgO1Y7TlWqE5iYx_Ku5uCQM1MCms55LmA')"></i>
+
+<div class="tgme_widget_message_video_wrap" style="width:1920px;padding-top:100%">
+  <video src="https://cdn1.telesco.pe/file/a97abce758.mp4?token=iN9yOP8BcncFBT4JHui00z0gKC_2pH7tmMWeEzbzWjYdjqlzCggcLrfTiTZrrHnwIQzN1jdOufmbxuvlh6e7Z-CPZZL-dQHs48bRNYtUYy2ou65po0sc27jbOWI3p_ckwnDAUsr4SplOK9WoO5OMWRnujdDhwUTCePoS9DDeFsgmTedO4k4-jGM_ycsxNqw5Pi4XzjdEGVyNI5Hm8Dg1tY9-ySSYg5LxR-U_y79ysPewfdzIGdABmHbunZGQiIRpdyld6uSjQdLdDMeEaEm-RZQuzX0QGKUmj94-YRSUFAYqIlYOawvnHYjR9nPG8GV5JZW5VPrk6UMlpbDAHd9kSA" class="tgme_widget_message_video js-message_video" width="100%" height="100%"></video>
+</div>
+<div class="message_video_play js-message_video_play"></div>
+<time class="message_video_duration js-message_video_duration">0:11</time>
+<div class="message_media_not_supported_wrap">
+  <div class="message_media_not_supported">
+    <div class="message_media_not_supported_label">This media is not supported in your browser</div>
+    <span class="message_media_view_in_telegram">VIEW IN TELEGRAM</span>
+  </div>
+</div></a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>AI Admins for Groups.</b> Groups can now add AI bots as admins to <b>process join requests </b>with unique features like <b>captcha support</b>.<br/><br/>June Features<br/><a href="https://t.me/telegram/446" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">1</a> •&nbsp;<a href="https://t.me/telegram/447" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">2</a> •&nbsp;<b>3</b> • <a href="https://t.me/telegram/449" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">More</a></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">2.1M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/448"><time datetime="2026-06-18T14:35:57+00:00" class="time">14:35</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/449" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDQ5LCJ0IjoxNzk4NzE3NjM3LCJoIjoiYzkwNWM0OGQ5ODE0N2NiZjkzIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<div class="tgme_widget_message_text js-message_text" dir="auto">For all the features from this update, like <b>links in poll options</b>, support for <b>.md files</b> and new <b>browser settings</b> –&nbsp;check out the full blog:<br/><a href="https://telegram.org/blog/watch-apps-and-more" target="_blank" rel="noopener">https://telegram.org/blog/watch-apps-and-more</a><br/><br/>June Features<br/><a href="https://t.me/telegram/446" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">1</a> •&nbsp;<a href="https://t.me/telegram/447" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">2</a> •&nbsp;<a href="https://t.me/telegram/448" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">3</a> • <b>More</b></div><a class="tgme_widget_message_link_preview" href="https://telegram.org/blog/watch-apps-and-more">
+  
+  <div class="link_preview_site_name accent_color" dir="auto">Telegram</div>
+  <i class="link_preview_image" style="background-image:url('https://cdn4.telesco.pe/file/Vzcsfc1valrk8-r4McyeZgS52THEL8gat-e8rX0pXUKyd0LOaNJfHOZ9IzT7dyYtdpLLlirmkjFXjFUqTBAKW5T7TiZvtO_nGubIiCkuQ8OV9pOj8wEVr9465eUn2DnjbXsuDsgIpZiCxir1SAWPzlhAXjoMA09C_zDutRD4jz-KVUqRwcVbsz4_FujnxmIVsVziuH7LFnt-ux_x_kjTfqNUySzMaotINAd7XAopKuzWKVPhhR_Hu-aS-n0gxzv7LPy5UwUrGfO5Yyf_DCN4yjPlIUQgzrOOkOUg8DDKulAZvCLApihBE99SLIeiWpOTtAm6ix1lu0Z7iXdVBTnXZw.jpg');padding-top:68.375%"></i>
+  <div class="link_preview_title" dir="auto">Smartwatch Apps, Rich Text for Bots, AI Guardians for Groups, and Much More</div>
+  <div class="link_preview_description" dir="auto">Today’s update brings Telegram to Apple Watch and Android smartwatches, adds filthy rich text for bots, lets AI admins screen new group members, and introduces smarter polls, browser controls, and much more.</div>
+</a>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">2.72M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/449"><time datetime="2026-06-18T14:36:06+00:00" class="time">14:36</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/450" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDUwLCJ0IjoxNzk4NzE3NjM3LCJoIjoiNjA2M2M3MDNhNjIxN2U1OTY1In0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<div class="media_supported_cont"><a class="tgme_widget_message_video_player js-message_video_player" href="https://t.me/telegram/450"><i class="tgme_widget_message_video_thumb" style="background-image:url('https://cdn1.telesco.pe/file/EzKSfBb5Pr4uq3Ve-DV6FZaVvUVXxqq4PYITBjtconAeWjL8DmXepnrKbUqYNEfhTJTkAPAOrRlZ7KlAva_8E1zpTV9MbFfF8mWdY_58QOZkQov7JfIz561aYCengd3iXqs0WM0TQTEvsi6yT6On22x1V59SI6iwBYv8tukgBv1150yks-xArdYFhp0_xWCrYH33Lu2RO3Dn5oIaPeBALj0dzBsrAzW37KYd8OgHoZgQU9r8TYMPgSJUgzbsak34aDX-2AanK9sR5S9_gBrY7Ot4pGXmwSOaFUGr_IdZw38_PG1YvAYrEelxYDtNW9IdSrZ1zzYiJ7OJA7cTUgDjyA')"></i>
+
+<div class="tgme_widget_message_video_wrap" style="width:1920px;padding-top:100%">
+  <video src="https://cdn1.telesco.pe/file/9998a6a814.mp4?token=m9YhmOgs1aefxuIQSRaKrd9jBA4B_3EGXTxTDzGRobYWfSP8lVcLjSGel2u4oqfmHJvA6t5TgYHs5JK2HYnvztMqblOliaL0sNr7griyXHCnmEG7Lk13AkTVPtMR5gjjr6PVFk-A6ZVmN9fKEPoFRmgAt7ETRzmRjITSC7nez48nihpA-x14FPmFOWv2rR2bqpNzNY869cJTcIAjkqM2IsQ-u0-fEKWqF9kd7hQ4GQJ-197HC9v-0JPWJVHzqbFTuW3tApDbFYscF9NDWjhfXovdQFHwe4k3z3Cr6IuUE6lHiW2zWp-85yiXRRWJH-tKDruuBvGaLFH_ffKkAVx-oA" class="tgme_widget_message_video js-message_video" width="100%" height="100%"></video>
+</div>
+<div class="message_video_play js-message_video_play"></div>
+<time class="message_video_duration js-message_video_duration">0:14</time>
+<div class="message_media_not_supported_wrap">
+  <div class="message_media_not_supported">
+    <div class="message_media_not_supported_label">This media is not supported in your browser</div>
+    <span class="message_media_view_in_telegram">VIEW IN TELEGRAM</span>
+  </div>
+</div></a><div class="tgme_widget_message_text js-message_text" dir="auto"><tg-emoji emoji-id="6028338546736107668"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E2AD90.png')"><b>⭐️</b></i></tg-emoji> <b>Rich Text Editor.</b> You can now create articles and long posts in a <b>visual editor</b> that supports <b>dozens of formatting options</b> and allows you to <b>generate text</b> with privacy-conscious AI tools.<br/><br/>July Features<br/><b>1</b> • <a href="https://t.me/telegram/451" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">2</a> •&nbsp;<a href="https://t.me/telegram/452" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">3</a> •&nbsp;<a href="https://t.me/telegram/453" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">4</a> •&nbsp;<a href="https://t.me/telegram/454" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">More</a></div></div><div class="media_not_supported_cont"><div class="message_media_not_supported_wrap">
+  <div class="message_media_not_supported">
+    <div class="message_media_not_supported_label">Please open Telegram to view this post</div>
+    <a href="https://t.me/telegram/450" class="message_media_view_in_telegram">VIEW IN TELEGRAM</a>
+  </div>
+</div></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">1.51M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/450"><time datetime="2026-07-19T17:57:15+00:00" class="time">17:57</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/451" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDUxLCJ0IjoxNzk4NzE3NjM3LCJoIjoiODUzMGRmNzA5NjNiMDEzNTgzIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<a class="tgme_widget_message_video_player js-message_video_player" href="https://t.me/telegram/451"><i class="tgme_widget_message_video_thumb" style="background-image:url('https://cdn1.telesco.pe/file/eJpbnLU8OYeo1NM9tfVhl2jBmfejJ3MrQfsOQcznniEed_FgzrNWASKoTp_9Kx7lwLteIrGQk0XL6-zdKsU9PuH5XhpqHhG3Cn80qfm9qSCnQ6Sw4LAXtxpwVfK3cduho1q1sNI0n2L5tz3CpOaZOzzUTIKiCOgXaZ8mANRqIKewqCZAP1BEqOSPrDMr6k8q3fW69go1ZpIBwO0PxaCzcYoC80aa_q_-lQgOPqRH8JkaNoLIPqtEGpdhWJnTL7ep-vJCrkrcUsHhb5jEqvEYkHgd5aHSNO2Pe2F4Kj1qa_IvBlTKNm_GdYj4_3UbffG2hR2ImL1er0TPWh8yidVGdg')"></i>
+
+<div class="tgme_widget_message_video_wrap" style="width:1920px;padding-top:100%">
+  <video src="https://cdn1.telesco.pe/file/6ca2d20645.mp4?token=ETw3ydJBtBk4ghl4LyNcpIk3Tt8dIndRX7kReUvdeTpO2G4deI88WZuAUm3gdcPwHWuc4X0BDhQ5-OCoVP9r5Q235fkZy0DmXsePC4QLcChMmqUI60goIt9qRmv0DYQLsCliHW1pElGmHqIU9Vl5Q4q3oAkeddTuF8cbEXEMp9lxcxYVul7bRQyhMr17zc7jx791llyyANqACTQbA2HvpVsW_yD8pVYuZBD-FBWRX_dj59nIJHZ8ojOb_GzIZTYiABFyNEmc0IfFEeWfKcdCisLk9x2m4_Hl5RRq3hLDgIBV8HD08eoJ2FJQP9IaV1nVw7LguEzen1t8MzDWECUuTDzoLYYGMqknLXWitR9ENcuYlvuH2_duRcW1gSNrDutwJRiNb4oohoOr2QiJZhWoYyGpijaw_6z9cGAq5qraeb67jIHbQJRGf3qFSIx1nXYKlYBH2IGEFbmyeDQT784STQ5YPI-eEt4U2NpNTzs5qqOhyJVQlX8AwFaoOXyE8JMF1U5N6F2kgYRk9lSL-fG7i4rS94h3rQJ8XKuOf9GXGF6tJT-wZRWgCS1AQJnzDxJQ0sz9GR52DM9Ho7mOsVJxsH0JrprSkZ-jLGCuNWz4izHcr0djjMAgjRxHVogYUkwXcmv5R27x7EdgEMGthHOr_gJwSqXM3BRMKCcD7HrBjy0" class="tgme_widget_message_video js-message_video" width="100%" height="100%"></video>
+</div>
+<div class="message_video_play js-message_video_play"></div>
+<time class="message_video_duration js-message_video_duration">0:18</time>
+<div class="message_media_not_supported_wrap">
+  <div class="message_media_not_supported">
+    <div class="message_media_not_supported_label">This media is not supported in your browser</div>
+    <span class="message_media_view_in_telegram">VIEW IN TELEGRAM</span>
+  </div>
+</div></a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Telegram Communities.</b> Several groups, channels and bots can now be <b>linked together</b> in a single community, where members can view and <b>join other chats</b> instantly.<br/><br/>July Features<br/><a href="https://t.me/telegram/450" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">1</a> • <b>2</b> •&nbsp;<a href="https://t.me/telegram/452" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">3</a> •&nbsp;<a href="https://t.me/telegram/453" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">4</a> •&nbsp;<a href="https://t.me/telegram/454" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">More</a></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">1.66M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/451"><time datetime="2026-07-19T17:57:29+00:00" class="time">17:57</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/452" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDUyLCJ0IjoxNzk4NzE3NjM3LCJoIjoiOWY2NWQ3OGZjN2EwYTgwYmYzIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<a class="tgme_widget_message_photo_wrap 5109473995509140547 1189642119_460000323" href="https://t.me/telegram/452" style="width:800px;background-image:url('https://cdn1.telesco.pe/file/H5B9BmkitlGKmYB-bt3QO2ofibzVmCKtrFODNZFl2yjLwG_tjrVYcjVdRvYt2TcY7q-wBJpCWmkyszo7UQFOoC19secgnJNT5n6MtsK0DHlZO1YGIPZKzLbMN4BpFjGkb4lxW36qmeodUd3KEvAJ7FGD2EJPVS8gB-TDpcqS5T7pgnxvWlfWJqaR3tQGpfIMrfYdjm8qTKxGAskmR8RQfDCbuzRMybc4qT-xci4SD7VL03ViDbLbh0i85Ezw_McyslZqbZ52WXD9GOB6hp5oR9xlmLeUGNV4FmOjt11LPknp1WOeDQNoYlI8SMm9b9ubi25_x__dzoM5VGcvfdMPRQ.jpg')">
+  <div class="tgme_widget_message_photo" style="padding-top:100%"></div>
+</a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Ephemeral Bot Messages.</b> You can now send <b>private commands</b> to bots in group chats and receive replies that are <b>only visible to you</b>.<br/><br/>July Features<br/><a href="https://t.me/telegram/450" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">1</a> • <a href="https://t.me/telegram/451" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">2</a> •&nbsp;<b>3</b> •&nbsp;<a href="https://t.me/telegram/453" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">4</a> •&nbsp;<a href="https://t.me/telegram/454" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">More</a></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">1.63M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/452"><time datetime="2026-07-19T17:57:31+00:00" class="time">17:57</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/453" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDUzLCJ0IjoxNzk4NzE3NjM3LCJoIjoiMWY0ZTgwNzhmZmE1OTlkYmZjIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<a class="tgme_widget_message_video_player js-message_video_player" href="https://t.me/telegram/453"><i class="tgme_widget_message_video_thumb" style="background-image:url('https://cdn1.telesco.pe/file/BDnOApiN2h0DbU-h9EVFePK3GlyfWVZQm_5R2_UxpkmmIIp_ujUVLiZXYzvhh-gGNVgVJqLUAFGMbWumeIKIvYVzYL9tQE2Eku5vr8WAz0JZCjNaJgqpgiEYE8Cz_FpuYrrZN-pVuSSBZQDiTMGm6xFUppnDTy0y2aoWFmD8uMpUJnzXn71EoMzjWciA5U1g_3hgQzwY4qgKN_VjGIVHlUBpBokr8qdfIAjIsGMFI3_9yoQzU9eYT8Fmj5xR8u4p4wdzAuCpOJMpAnENcJk56ndLVVylSCH88miSuYbghefoUUJ23DCWFl0uCtXGegIS3B9JBKvpcimG_i6fGCWOPw')"></i>
+
+<div class="tgme_widget_message_video_wrap" style="width:1920px;padding-top:100%">
+  <video src="https://cdn1.telesco.pe/file/e07208aa9b.mp4?token=ZQsNaVo3YXLpOePJxb7t3UXdu0W31snfxX58qbrXFqLzSx09JaacsSUu2CB3ZRTi2p72qUZYwHYRyzkXGhM4Dfe_erh1aXV7RByUN6gB30kOx4OCrOEextxlbcXdhxGTGLkiuuS3mhgZMHt7dqPZ-N2XMvkdtmbGXlZopQ9Mb5CHVYMAwf0pRjN5i3W2v5xczyGff5uv8PHo1Qn6ti1MdTf11so_diS-ap2v6GSFawQ76E8jb_uyHnPuu7o4Ctg5Z5PR4wy6u31qgFfmSeOxQa6Dt81_henJtdxaWhoG1GZuinTMjgKXDjGeJTrbAud-NpNaDA-WpXKFhs3FI_f8aQ" class="tgme_widget_message_video js-message_video" width="100%" height="100%"></video>
+</div>
+<div class="message_video_play js-message_video_play"></div>
+<time class="message_video_duration js-message_video_duration">0:09</time>
+<div class="message_media_not_supported_wrap">
+  <div class="message_media_not_supported">
+    <div class="message_media_not_supported_label">This media is not supported in your browser</div>
+    <span class="message_media_view_in_telegram">VIEW IN TELEGRAM</span>
+  </div>
+</div></a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>350 Million GIFs.</b> The GIF panel now contains over 350 million GIFs <b>in 36 languages</b>.<br/><br/>Your Telegram GIF searches are <b>entirely private</b> and <b>do not rely</b> on any third parties.<br/><br/>July Features<br/><a href="https://t.me/telegram/450" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">1</a> • <a href="https://t.me/telegram/451" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">2</a> •&nbsp;<a href="https://t.me/telegram/452" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">3</a> •&nbsp;<b>4</b> •&nbsp;<a href="https://t.me/telegram/454" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">More</a></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">2.27M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/453"><time datetime="2026-07-19T17:58:17+00:00" class="time">17:58</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/454" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDU0LCJ0IjoxNzk4NzE3NjM3LCJoIjoiN2M3OTMxZTcyYmJlNjk0ODYzIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<div class="tgme_widget_message_text js-message_text" dir="auto">For all the details on these new features, check out our blog:<br/><a href="https://telegram.org/blog/communities-editor-invisible-messages" target="_blank" rel="noopener">https://telegram.org/blog/communities-editor-invisible-messages</a><br/><br/>July Features<br/><a href="https://t.me/telegram/450" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">1</a> • <a href="https://t.me/telegram/451" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">2</a> •&nbsp;<a href="https://t.me/telegram/452" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">3</a> •&nbsp;<a href="https://t.me/telegram/453" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">4</a> •&nbsp;<b>More</b></div><a class="tgme_widget_message_link_preview" href="https://telegram.org/blog/communities-editor-invisible-messages">
+  
+  <div class="link_preview_site_name accent_color" dir="auto">Telegram</div>
+  <i class="link_preview_image" style="background-image:url('https://cdn4.telesco.pe/file/ZmQKYXSpRF0ezAMymtrbMq5DqsMJOWd9Q4Ebq-cZiPFUN2g4S540wGrEpFvhqvDL56yJLzjaREAFuRmagoZCvUvlWldMo1f7qRY7rZ0pFP6U5TfV8jupAXOryu42Klx0_8lPkGYVkxXBUasz9jcwG8azuaaSDXLKGCV_C7J1hIzoqHcDyhZ5iul9OENc8iD29G3JlPxma8tMFGaPjHJyoNRGEGJcGgPHZcL3Q36uSsjYKmoGvOJdbxijpLmpLB87LHkTy1c2nhDnbVx0XwokFI4mauVvhzEVB5-uwp7nV_n0t6kCH0kznkVhXKFE3jhVI1ybwEgtWuDO_2e7Ajqk_g.jpg');padding-top:68.375%"></i>
+  <div class="link_preview_title" dir="auto">Rich Text Editor, Communities, Ephemeral Messages in Groups, 350 Million GIFs</div>
+  <div class="link_preview_description" dir="auto">Introducing a rich text editor to format and generate text, Telegram Communities linking together several groups, channels and bots, ephemeral bot messages in groups, search for over 350 million GIFs and much more.</div>
+</a>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">2.92M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/454"><time datetime="2026-07-19T17:58:20+00:00" class="time">17:58</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/455" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDU1LCJ0IjoxNzk4NzE3NjM3LCJoIjoiY2NmYTY1OWU1ZTc3OTExYjdjIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<a class="tgme_widget_message_video_player js-message_video_player" href="https://t.me/telegram/455"><i class="tgme_widget_message_video_thumb" style="background-image:url('https://cdn1.telesco.pe/file/mNfScGITyE-kuhntLjdi230MMGT3ROvAYkxQnd8o9gyQuMgR4k3rHsBL_MFEbGpgUsGx1eur8-3i_Bhwm6ZjZjkwwsUJ33mozL1u3nKXtSnkdAZQYlooR5UUDTR-BQvaagmF5UjvJg91RfOWZ7kpqoWYPNMdMfkPVPJNfUHyrtJMAIu28WnqmF2xhV4cl63igfwOCrAtqapnJX3eq1hjvYFFTplvzgIVXbce517w1vGRHMdfaheamxbvETplzukqcaaW-EWFCP9azZFJcPL_VAIi-9NDewrPSY7lDiCY2O0FwmGCWOotgz-OcqTo7-6LXsTGWnIaFzaANH3bT-BnLQ')"></i>
+
+<div class="tgme_widget_message_video_wrap" style="width:1920px;padding-top:100%">
+  <video src="https://cdn1.telesco.pe/file/566183f75b.mp4?token=nyzO3Fykp07pqnZnMCqE8YrI5A35wZP4kcGqWGMLqmfs9H-6oXJvChSIWaH7X4Zp28gpRN_yQtak8dTfjm8skkNXgltV8VCweF4TFhIkIaVG4cw8ARINp_L6LdlSwmGGplo8fDcWzUWrTJ8jfUWEzL8ItDbzQsG3XEitWWI-IWzRGpdpmA8ioO41mUyVHpr2BCxREX66SuOHaRBUlcfHr3gwaiAu-eUYJN_EAe52Ic_V6Xht7cJMCtTI91htlHQ7ZGTEZC21v_r2yyqwy5MrCpX0_LJFFzzjdwbfTnJm7-h2Ir97LaV9i5Li3qzetKzcoxMsRkTvg9QbKfvBoxK7hg" class="tgme_widget_message_video js-message_video" width="100%" height="100%"></video>
+</div>
+<div class="message_video_play js-message_video_play"></div>
+<time class="message_video_duration js-message_video_duration">0:10</time>
+<div class="message_media_not_supported_wrap">
+  <div class="message_media_not_supported">
+    <div class="message_media_not_supported_label">This media is not supported in your browser</div>
+    <span class="message_media_view_in_telegram">VIEW IN TELEGRAM</span>
+  </div>
+</div></a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Welcome Messages.</b> Group and channel owners can now add messages that appear when a <b>new member joins</b>.<br/><br/>These messages are <b>only visible</b> to the person who joins the chat.<br/><br/>August Features<br/><b>1</b> •&nbsp;<a href="https://t.me/telegram/456" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">2</a> •&nbsp;<a href="https://t.me/telegram/457" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">3</a> •&nbsp;<a href="https://t.me/telegram/458" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">4</a> •&nbsp;<a href="https://t.me/telegram/459" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">5</a> •&nbsp;<a href="https://t.me/telegram/460" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">More</a></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">1.5M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta">edited &nbsp;<a class="tgme_widget_message_date" href="https://t.me/telegram/455"><time datetime="2026-08-26T19:11:05+00:00" class="time">19:11</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/456" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDU2LCJ0IjoxNzk4NzE3NjM3LCJoIjoiZWY5YmZiYjg0NTNmYWRhZGYxIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<a class="tgme_widget_message_video_player js-message_video_player" href="https://t.me/telegram/456"><i class="tgme_widget_message_video_thumb" style="background-image:url('https://cdn1.telesco.pe/file/Kek47FUMatG6KJ-9DvggN4n5XcOYn81QLyl9u0_DzYdi9c2fpc647PrjgvhI1pPzUHy88Mk2pYtnuwqz1XDUzv5YJVYge-GCIfYdLl4077YGArFFW5NxG_Rw2h0ihy1BDm2JI7iptUWsHwKeSM1wTTavHI1lO4NohH_KddkMimxryvjMYtqdNsckP6qmwKraf2d6j5w7Gl8fsxE3kg0b2AG1xMnClcmyrcJky1VWaj_sectBZRxBnARctYWlSkwOJXAEF937VhP692ih0CRKPyD0y2EZ8G6-zUSJIwpCmYJl_OSfb4YChHfmw4nGJ8CjSmJEdCTHzGr-CNSL-OSdTw')"></i>
+
+<div class="tgme_widget_message_video_wrap" style="width:1920px;padding-top:100%">
+  <video src="https://cdn1.telesco.pe/file/72caa72e9c.mp4?token=YoiMnHThsGBDEzwFiKVNnnZJvWOGLUYRkDfTqO_Yj3yp4FvuJfY0ENxRM_73IOvyS94eissLCimdaIGPp29rkIukR2LhLU3T_rwMNRGkkSTrqe95fbNc5zF3cllgT9VDVmFB00n9Cmdn9-EZNqEcgh1unsBTdGvfIjf2m1LPr6RkeJDR0l0peWpEqIJ4XiTs8XOu46FiZpGurx6etvoyZRB1_fi_jmIykclE36U_AlapL7M6QrrvBNSC5RAnBy4_7cTWDk8KpnujlI4O7n7CVtw_ZiMBGlf2jwyAiaTJSbtdLWuup2mWFKleEZ47tIjHNYbmsM24Df6dObYed1F9gQ" class="tgme_widget_message_video js-message_video" width="100%" height="100%"></video>
+</div>
+<div class="message_video_play js-message_video_play"></div>
+<time class="message_video_duration js-message_video_duration">0:10</time>
+<div class="message_media_not_supported_wrap">
+  <div class="message_media_not_supported">
+    <div class="message_media_not_supported_label">This media is not supported in your browser</div>
+    <span class="message_media_view_in_telegram">VIEW IN TELEGRAM</span>
+  </div>
+</div></a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Buttons Inside Messages.</b> Developers are now able to put <b>multiple buttons</b> inside a message and create <b>custom flows</b>.<br/><br/>August Features<br/><a href="https://t.me/telegram/455" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">1</a> •&nbsp;<b>2</b> •&nbsp;<a href="https://t.me/telegram/457" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">3</a> •&nbsp;<a href="https://t.me/telegram/458" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">4</a> •&nbsp;<a href="https://t.me/telegram/459" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">5</a> •&nbsp;<a href="https://t.me/telegram/460" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">More</a></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">1.62M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/456"><time datetime="2026-08-26T19:11:39+00:00" class="time">19:11</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/457" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDU3LCJ0IjoxNzk4NzE3NjM3LCJoIjoiMGRhYTY3MzEwMTFkYWM3MDUwIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<a class="tgme_widget_message_photo_wrap 4931865153515490549 1148289338_460000501" href="https://t.me/telegram/457" style="width:800px;background-image:url('https://cdn1.telesco.pe/file/AMHpyRVXwKu7wRL83ygQnI9EAXPtthJ8hzjfYCMThO2Db3mzIas3-irMFS6DWNS8s1tvIaFhhIVZSmRQtuu9vAqr7PK6sexoELoCphurQsDnWVi3Gn25MNLrco4MntTX4CP9e9Gsh66yStvbW3XMyIeJYjc11Y8hHIxCu_qx2shGXr-87GCmNm-gR3qkZXacCkj7llztMovI6C4WltAn7a3fOOx1c4fu7gzen8YhbtuW_mJ8QeT1XFA5kPaxQrHNAutsoJQgm8sXjnjdsLGgTuzYoRkOzNdB5Fc6ztzmsIey0L6z_ewa-Wn6d5fvDMAO0NTH7nVAhQZDitn0hWuSWg.jpg')">
+  <div class="tgme_widget_message_photo" style="padding-top:100%"></div>
+</a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Inline Documents.</b> The <a href="https://t.me/telegram/450" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">rich text editor</a> now supports <b>inline documents</b>, files and <b>music</b> anywhere in your text.<br/><br/>August Features<br/><a href="https://t.me/telegram/455" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">1</a> •&nbsp;<a href="https://t.me/telegram/456" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">2</a> •&nbsp;<b>3</b> •&nbsp;<a href="https://t.me/telegram/458" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">4</a> •&nbsp;<a href="https://t.me/telegram/459" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">5</a> •&nbsp;<a href="https://t.me/telegram/460" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">More</a></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">1.64M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/457"><time datetime="2026-08-26T19:11:54+00:00" class="time">19:11</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/458" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDU4LCJ0IjoxNzk4NzE3NjM3LCJoIjoiOGNlMmI3YzU1OGUwMWQ0NjRlIn0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<a class="tgme_widget_message_photo_wrap 4931865153515490550 1148289338_460000502" href="https://t.me/telegram/458" style="width:800px;background-image:url('https://cdn1.telesco.pe/file/iepJMY6tdVrN69NwJG5DMoN-3DMrrVCaugWK3bLqr4_ad2-E-Ayh17NDLOCWc38KqIM49Fkd8r-1KrRykm7EoeBHizgvEI8qiygm16Z09qKUtBfZtc1wtAngFuVq9uJbJslcVawrNcpHKyBqqGPTlL_8xtd5a_5mg-U2IHxAcVfrIn7jrc9oTY9uxHvxOhwhbcDrqaXOh2hSwmRuh_Tg4JM148Nag83pIgR2_Va6xRxLuDFfMtIMa-q5XV9i53r2QJm4C8xEC1BRET8eUWshLxQA9HHTQNFOG7W42aa4dy03K8Dt12brncep5_NcCHTwATa0osi-PST1whniVZSbDA.jpg')">
+  <div class="tgme_widget_message_photo" style="padding-top:97.375%"></div>
+</a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Placeholders for App Updates.</b> If a user with an <b>outdated app</b> encounters a new feature, they can now <b>instantly tap</b> to download the latest update.<br/><br/>August Features<br/><a href="https://t.me/telegram/455" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">1</a> •&nbsp;<a href="https://t.me/telegram/456" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">2</a> •&nbsp;<a href="https://t.me/telegram/457" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">3</a> •&nbsp;<b>4</b> •&nbsp;<a href="https://t.me/telegram/459" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">5</a> •&nbsp;<a href="https://t.me/telegram/460" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">More</a></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">1.91M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/458"><time datetime="2026-08-26T19:12:04+00:00" class="time">19:12</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/459" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDU5LCJ0IjoxNzk4NzE3NjM3LCJoIjoiNWU1MWQwZThiMDgyMzlmNmY2In0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<a class="tgme_widget_message_video_player js-message_video_player" href="https://t.me/telegram/459"><i class="tgme_widget_message_video_thumb" style="background-image:url('https://cdn1.telesco.pe/file/tH7pafD4nZepianal-XEzoXyOXenueyaiD0Qv6kuBRjGTBV61IamZ86F6v4yK2XeiEbaEgmnT2XHSp1THH-4kZPCSt6pPmrvjXgdr-DbZpy2PsFm-vu0GBt_3I6nGEt1Yg8ON0RrQr1siC5519agEJNPzFqhk9rEF2J49NIY2XJ5Xe-PTYUG4820X4vI3UTOBDdMnVGR-dkJm2DcZ6vturyCrCUEmC1-9IrNPnSRddl6D_-kEJiQRxMq8Z-R4Xizxtpzehe65uPQwwd3C4myANDhuzrQ1q6pXquDR17UjSpT53WGoad53_zKeHLA5N7dvRl-O_0hjtriCeGQGZVsuQ')"></i>
+
+<div class="tgme_widget_message_video_wrap" style="width:1920px;padding-top:100%">
+  <video src="https://cdn1.telesco.pe/file/6efb59a075.mp4?token=TymrpC_kZCYW5KQNU0R7FQ19bgG8qHCnfslqRRzKO-a1-74_6WXc_SaV8Wfbng2rbQul3mgs-pGSuJFMPVDfyPlpEvl9ai_AfE_7V11P1SvTkTQKICS83fXC38Ceg-b96zoXQ36SVT_CCgnBDcqCFixuc_ymUHmuOTZqgYDujnSPACn_W6CLuvjfVDeU2YWFFeuT6wz075NLTupxGKYn_zHHKySHb6ooKQjgSaMkp4pb6t-fp9Sr-wBGOEUWnlBLtgRwVPOihAylhEzv4y5fgnq_ec9CUW3PGlG3zODug7n4Q0Q8ydg1eb6lzW9KeL1HRjextvPb8E2MN4MQOWv2sw" class="tgme_widget_message_video js-message_video" width="100%" height="100%"></video>
+</div>
+<div class="message_video_play js-message_video_play"></div>
+<time class="message_video_duration js-message_video_duration">0:12</time>
+<div class="message_media_not_supported_wrap">
+  <div class="message_media_not_supported">
+    <div class="message_media_not_supported_label">This media is not supported in your browser</div>
+    <span class="message_media_view_in_telegram">VIEW IN TELEGRAM</span>
+  </div>
+</div></a><div class="tgme_widget_message_text js-message_text" dir="auto"><b>Signed Gifts.</b> You can now add <b>your signature</b> and a comment to gifts you buy via the <a href="https://t.me/telegram/382" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">gift marketplace</a>.<br/><br/>August Features<br/><a href="https://t.me/telegram/455" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">1</a> •&nbsp;<a href="https://t.me/telegram/456" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">2</a> •&nbsp;<a href="https://t.me/telegram/457" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">3</a> •&nbsp;<a href="https://t.me/telegram/458" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">4</a> •&nbsp;<b>5</b> •&nbsp;<a href="https://t.me/telegram/460" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">More</a></div>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">3.14M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/459"><time datetime="2026-08-26T19:12:24+00:00" class="time">19:12</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div><div class="tgme_widget_message_wrap js-widget_message_wrap"><div class="tgme_widget_message text_not_supported_wrap js-widget_message" data-post="telegram/460" data-view="eyJjIjotMTAwNTY0MDg5MiwicCI6NDYwLCJ0IjoxNzk4NzE3NjM3LCJoIjoiN2ZiNjIxMWRmOWYzZmE3ZTE3In0">
+  <div class="tgme_widget_message_user"><a href="https://t.me/telegram"><i class="tgme_widget_message_user_photo bgcolor4" data-content="T"><img src="https://cdn1.telesco.pe/file/bB6HE_xWQGTq2ei_7ZNNzeqALYo21xgbRi_LY67d4YYEZXSnk7T0D6nRAuJmNCzNANKGjSrsKlkxs3E37ByP2gIv_Y97qavZsHGjsd_jqL9OiO8O67mENZdjA3ioLQz5emCIbhLSsK0TrWRw6lYiclW7dRcCCjpqw4qXS68VFJvN62bnF9DMgWcz8y66DF5bwmzosOjvqMJ5Cno3wh7UzaasQ1Nzs1kjSOz8Ym98EmtHPCO1HGOSWDN9Soqr0s-sMuwcjiQbd5M1Ts7Hiu0ybQd0gBAWyWxc0YYyZKOoZV35fCsKogjWGeq9lhryz9XD1cBiHsWcKs3D9s09LT_a6g.jpg"></i></a></div>
+  <div class="tgme_widget_message_bubble">
+    
+        <i class="tgme_widget_message_bubble_tail">
+      <svg class="bubble_icon" width="9px" height="20px" viewBox="0 0 9 20">
+        <g fill="none">
+          <path class="background" fill="#ffffff" d="M8,1 L9,1 L9,20 L8,20 L8,18 C7.807,15.161 7.124,12.233 5.950,9.218 C5.046,6.893 3.504,4.733 1.325,2.738 L1.325,2.738 C0.917,2.365 0.89,1.732 1.263,1.325 C1.452,1.118 1.72,1 2,1 L8,1 Z"></path>
+          <path class="border_1x" fill="#d7e3ec" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0 L9,0 L9,20 L7,20 L7,20 L7.002,18.068 C6.816,15.333 6.156,12.504 5.018,9.58 C4.172,7.406 2.72,5.371 0.649,3.475 C-0.165,2.729 -0.221,1.464 0.525,0.649 C0.904,0.236 1.439,0 2,0 Z"></path>
+          <path class="border_2x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.5 L9,0.5 L9,20 L7.5,20 L7.5,20 L7.501,18.034 C7.312,15.247 6.64,12.369 5.484,9.399 C4.609,7.15 3.112,5.052 0.987,3.106 C0.376,2.547 0.334,1.598 0.894,0.987 C1.178,0.677 1.579,0.5 2,0.5 Z"></path>
+          <path class="border_3x" d="M9,1 L2,1 C1.72,1 1.452,1.118 1.263,1.325 C0.89,1.732 0.917,2.365 1.325,2.738 C3.504,4.733 5.046,6.893 5.95,9.218 C7.124,12.233 7.807,15.161 8,18 L8,20 L9,20 L9,1 Z M2,0.667 L9,0.667 L9,20 L7.667,20 L7.667,20 L7.668,18.023 C7.477,15.218 6.802,12.324 5.64,9.338 C4.755,7.064 3.243,4.946 1.1,2.983 C0.557,2.486 0.52,1.643 1.017,1.1 C1.269,0.824 1.626,0.667 2,0.667 Z"></path>
+        </g>
+      </svg>
+    </i>
+    <div class="tgme_widget_message_author accent_color"><a class="tgme_widget_message_owner_name" href="https://t.me/telegram"><span dir="auto">Telegram News</span></a></div>
+
+
+<div class="tgme_widget_message_text js-message_text" dir="auto">For all the info from today&#39;s update and a look back at <b>13 years of Telegram features</b> — check out our blog:<br/><a href="https://telegram.org/blog/welcome-messages-buttons-TG-13" target="_blank" rel="noopener">https://telegram.org/blog/welcome-messages-buttons-TG-13</a><br/><br/>August Features<br/><a href="https://t.me/telegram/455" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">1</a> •&nbsp;<a href="https://t.me/telegram/456" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">2</a> •&nbsp;<a href="https://t.me/telegram/457" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">3</a> •&nbsp;<a href="https://t.me/telegram/458" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">4</a> •&nbsp;<a href="https://t.me/telegram/459" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">5</a> •&nbsp;<b>More</b></div><a class="tgme_widget_message_link_preview" href="https://telegram.org/blog/welcome-messages-buttons-TG-13">
+  
+  <div class="link_preview_site_name accent_color" dir="auto">Telegram</div>
+  <i class="link_preview_image" style="background-image:url('https://cdn4.telesco.pe/file/hSnfuaUR134Ixjd5FrWSIU9DG7sndeOS6YBIxwiKIk763-Q92rp-ifGXHAOD3OkYTPqfcEjZ6ui0vSX2cssesNuIqUWUiGsomByHWWIuzdLiUp4r6EX4OjX20nLVoZrWU392MoXbqTVNTBLyLHUYic_jO-6VGetW5yDKtzdJzZMjCyrmj4CKwG8hE_m0atpGBgDiysUUp2d_4gGuIAYxPqhnXmwUrPYIYx3o944Ri0avTx2FfiFHaHMYdQzAEbXkbmrAh9eiE1PZAf7T65R9I5hEbcLPLpV4T5hiIlCcYqtTF1INB_xh7nK7wqxARhgfXsSAiFkKb-tbVrYjeXK0nQ.jpg');padding-top:68.375%"></i>
+  <div class="link_preview_title" dir="auto">Welcome Messages, Buttons in Messages and Signed Gifts</div>
+  <div class="link_preview_description" dir="auto">Introducing Welcome Messages to greet new members of groups or channels, Buttons in Messages to make any text interactive, Inline Documents in Messages and much more.</div>
+</a>
+<div class="tgme_widget_message_footer compact js-message_footer">
+  
+  <div class="tgme_widget_message_info short js-message_info">
+    <span class="tgme_widget_message_views">3.55M</span><span class="copyonly"> views</span><span class="tgme_widget_message_meta"><a class="tgme_widget_message_date" href="https://t.me/telegram/460"><time datetime="2026-08-26T19:12:34+00:00" class="time">19:12</time></a></span>
+  </div>
+</div>
+  </div>
+  
+</div></div>
+    </section>
+  </div>
+</main>
+    <script src="//telegram.org/js/jquery.min.js"></script>
+    <script src="//telegram.org/js/jquery-ui.min.js"></script>
+    <script src="//telegram.org/js/tgwallpaper.min.js?3"></script>
+<script src="//telegram.org/js/tgsticker.js?32"></script>
+
+    <script src="//telegram.org/js/widget-frame.js?68"></script>
+    <script src="//telegram.org/js/telegram-web.js?14"></script>
+    <script>TWeb.init();
+</script>
+    
+  </body>
+</html>
+<!-- page generated in 46.28ms -->

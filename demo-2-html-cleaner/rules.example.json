@@ -1,0 +1,10 @@
+[
+  {
+    "files": ["*dialog_1*.html"],
+    "selector": "div.message.hidden_block",
+    "contains": "необязательная подстрока для точного отбора"
+  },
+  {
+    "selector": ".message[data-id=\"12345\"]"
+  }
+]

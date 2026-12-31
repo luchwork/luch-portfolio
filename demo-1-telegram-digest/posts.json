@@ -1,0 +1,122 @@
+[
+  {
+    "id": "telegram/441",
+    "date": "2026-05-14T16:08:31+00:00",
+    "link": "https://t.me/telegram/441",
+    "text": "Bot-to-Bot Communication. Bots are now able to respond to other bots , not just users. AI enthusiasts can utilize this to create custom workflows with autonomous agents . May Features 1 • 2 • 3 • 4 • 5 • More"
+  },
+  {
+    "id": "telegram/442",
+    "date": "2026-05-14T16:08:52+00:00",
+    "link": "https://t.me/telegram/442",
+    "text": "Chat Automation in Profiles. Every Telegram user can now connect a bot to their profile – and let it respond to messages on their behalf. May Features 1 • 2 • 3 • 4 • 5 • More"
+  },
+  {
+    "id": "telegram/443",
+    "date": "2026-05-14T16:09:19+00:00",
+    "link": "https://t.me/telegram/443",
+    "text": "Custom AI Styles. The text editor allows anyone to use their own prompts to build unique styles . Each custom style has a shareable link so others users can add it to their editor. May Features 1 • 2 • 3 • 4 • 5 • More"
+  },
+  {
+    "id": "telegram/444",
+    "date": "2026-05-14T16:09:39+00:00",
+    "link": "https://t.me/telegram/444",
+    "text": "Expanded Emoji and Sticker Search. Over 100 million emoji and stickers can now be found via the search function in the sticker panel. May Features 1 • 2 • 3 • 4 • 5 • More"
+  },
+  {
+    "id": "telegram/445",
+    "date": "2026-05-14T16:09:50+00:00",
+    "link": "https://t.me/telegram/445",
+    "text": "For all the features from this update, like statistics and custom limits for polls, streaming text for bots, silent scheduled messages and more – check out the full blog: https://telegram.org/blog/ai-bot-revolution-11-new-features May Features 1 • 2 • 3 • 4 • 5 • More"
+  },
+  {
+    "id": "telegram/446",
+    "date": "2026-06-18T14:34:18+00:00",
+    "link": "https://t.me/telegram/446",
+    "text": "Watch Apps. Telegram is now available on Apple and Android smartwatches . Send messages, manage your chats and more without your phone nearby . June Features 1 • 2 • 3 • More"
+  },
+  {
+    "id": "telegram/447",
+    "date": "2026-06-18T14:35:36+00:00",
+    "link": "https://t.me/telegram/447",
+    "text": "Rich Text Formatting for Bots. Telegram bots and AI agents now have access to nearly 100 text formats – like headers, tables, math or code formatting and more. June Features 1 • 2 • 3 • More"
+  },
+  {
+    "id": "telegram/448",
+    "date": "2026-06-18T14:35:57+00:00",
+    "link": "https://t.me/telegram/448",
+    "text": "AI Admins for Groups. Groups can now add AI bots as admins to process join requests with unique features like captcha support . June Features 1 • 2 • 3 • More"
+  },
+  {
+    "id": "telegram/449",
+    "date": "2026-06-18T14:36:06+00:00",
+    "link": "https://t.me/telegram/449",
+    "text": "For all the features from this update, like links in poll options , support for .md files and new browser settings – check out the full blog: https://telegram.org/blog/watch-apps-and-more June Features 1 • 2 • 3 • More"
+  },
+  {
+    "id": "telegram/450",
+    "date": "2026-07-19T17:57:15+00:00",
+    "link": "https://t.me/telegram/450",
+    "text": "⭐️ Rich Text Editor. You can now create articles and long posts in a visual editor that supports dozens of formatting options and allows you to generate text with privacy-conscious AI tools. July Features 1 • 2 • 3 • 4 • More"
+  },
+  {
+    "id": "telegram/451",
+    "date": "2026-07-19T17:57:29+00:00",
+    "link": "https://t.me/telegram/451",
+    "text": "Telegram Communities. Several groups, channels and bots can now be linked together in a single community, where members can view and join other chats instantly. July Features 1 • 2 • 3 • 4 • More"
+  },
+  {
+    "id": "telegram/452",
+    "date": "2026-07-19T17:57:31+00:00",
+    "link": "https://t.me/telegram/452",
+    "text": "Ephemeral Bot Messages. You can now send private commands to bots in group chats and receive replies that are only visible to you . July Features 1 • 2 • 3 • 4 • More"
+  },
+  {
+    "id": "telegram/453",
+    "date": "2026-07-19T17:58:17+00:00",
+    "link": "https://t.me/telegram/453",
+    "text": "350 Million GIFs. The GIF panel now contains over 350 million GIFs in 36 languages . Your Telegram GIF searches are entirely private and do not rely on any third parties. July Features 1 • 2 • 3 • 4 • More"
+  },
+  {
+    "id": "telegram/454",
+    "date": "2026-07-19T17:58:20+00:00",
+    "link": "https://t.me/telegram/454",
+    "text": "For all the details on these new features, check out our blog: https://telegram.org/blog/communities-editor-invisible-messages July Features 1 • 2 • 3 • 4 • More"
+  },
+  {
+    "id": "telegram/455",
+    "date": "2026-08-26T19:11:05+00:00",
+    "link": "https://t.me/telegram/455",
+    "text": "Welcome Messages. Group and channel owners can now add messages that appear when a new member joins . These messages are only visible to the person who joins the chat. August Features 1 • 2 • 3 • 4 • 5 • More"
+  },
+  {
+    "id": "telegram/456",
+    "date": "2026-08-26T19:11:39+00:00",
+    "link": "https://t.me/telegram/456",
+    "text": "Buttons Inside Messages. Developers are now able to put multiple buttons inside a message and create custom flows . August Features 1 • 2 • 3 • 4 • 5 • More"
+  },
+  {
+    "id": "telegram/457",
+    "date": "2026-08-26T19:11:54+00:00",
+    "link": "https://t.me/telegram/457",
+    "text": "Inline Documents. The rich text editor now supports inline documents , files and music anywhere in your text. August Features 1 • 2 • 3 • 4 • 5 • More"
+  },
+  {
+    "id": "telegram/458",
+    "date": "2026-08-26T19:12:04+00:00",
+    "link": "https://t.me/telegram/458",
+    "text": "Placeholders for App Updates. If a user with an outdated app encounters a new feature, they can now instantly tap to download the latest update. August Features 1 • 2 • 3 • 4 • 5 • More"
+  },
+  {
+    "id": "telegram/459",
+    "date": "2026-08-26T19:12:24+00:00",
+    "link": "https://t.me/telegram/459",
+    "text": "Signed Gifts. You can now add your signature and a comment to gifts you buy via the gift marketplace . August Features 1 • 2 • 3 • 4 • 5 • More"
+  },
+  {
+    "id": "telegram/460",
+    "date": "2026-08-26T19:12:34+00:00",
+    "link": "https://t.me/telegram/460",
+    "text": "For all the info from today's update and a look back at 13 years of Telegram features — check out our blog: https://telegram.org/blog/welcome-messages-buttons-TG-13 August Features 1 • 2 • 3 • 4 • 5 • More"
+  }
+]

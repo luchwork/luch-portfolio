@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="1500" viewBox="0 0 1200 1500">
+  <rect width="1200" height="1500" fill="#f3ecdf"/>
+  <rect x="34" y="34" width="1132" height="1432" fill="none" stroke="#243a32" stroke-width="2"/>
+
+  <g transform="translate(76 74)">
+    <path d="M0 20 L20 0 L40 20 L20 40 Z" fill="none" stroke="#6d2d26" stroke-width="3"/>
+    <path d="M9 20 L31 20 M20 9 L20 31" stroke="#6d2d26" stroke-width="2" stroke-dasharray="4 4"/>
+    <text x="58" y="19" fill="#243a32" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="700" letter-spacing="5">ШТИФТ</text>
+    <text x="60" y="47" fill="#58645e" font-family="DejaVu Sans, sans-serif" font-size="16" letter-spacing="2">ОБУВНАЯ МАСТЕРСКАЯ</text>
+  </g>
+
+  <text x="1122" y="99" text-anchor="end" fill="#58645e" font-family="DejaVu Sans, sans-serif" font-size="17" letter-spacing="2">РЕМОНТ И РЕСТАВРАЦИЯ</text>
+  <line x1="76" y1="156" x2="1124" y2="156" stroke="#b9ad9b" stroke-width="1"/>
+
+  <text x="74" y="275" fill="#243a32" font-family="DejaVu Serif, serif" font-size="78" font-weight="700">Удобную пару</text>
+  <text x="74" y="369" fill="#6d2d26" font-family="DejaVu Serif, serif" font-size="78" font-weight="700">можно починить</text>
+  <text x="78" y="434" fill="#3f4b45" font-family="DejaVu Sans, sans-serif" font-size="27">Набойки, подошва, молнии и реставрация кожи.</text>
+
+  <path d="M736 472 C1045 510 1122 733 1034 943 C952 1138 686 1273 426 1185" fill="none" stroke="#6d2d26" stroke-width="3" stroke-dasharray="10 13" opacity="0.22"/>
+  <circle cx="829" cy="870" r="355" fill="#e8ddcc"/>
+
+  <image x="380" y="495" width="780" height="780" preserveAspectRatio="xMidYMid meet" xlink:href="/home/maxim/AI/telegram-companion/demo-4-design/boots-asset.png"/>
+
+  <g transform="translate(78 665)">
+    <text x="0" y="0" fill="#243a32" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700">Начните с трёх фото</text>
+    <text x="0" y="52" fill="#4a554f" font-family="DejaVu Sans, sans-serif" font-size="24">
+      <tspan x="0" dy="0">Общий вид пары, крупный</tspan>
+      <tspan x="0" dy="37">план повреждения и подошва.</tspan>
+      <tspan x="0" dy="37">Мастер подскажет, какой</tspan>
+      <tspan x="0" dy="37">ремонт возможен и что</tspan>
+      <tspan x="0" dy="37">нужно проверить очно.</tspan>
+    </text>
+  </g>
+
+  <g transform="translate(78 1015)">
+    <rect width="326" height="84" fill="#243a32"/>
+    <text x="163" y="53" text-anchor="middle" fill="#f8f2e8" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" letter-spacing="1">ОТПРАВИТЬ ФОТО</text>
+  </g>
+
+  <text x="78" y="1300" fill="#6d2d26" font-family="DejaVu Serif, serif" font-size="27" font-style="italic">Сначала оценим. Потом начнём работу.</text>
+
+  <line x1="76" y1="1364" x2="1124" y2="1364" stroke="#b9ad9b" stroke-width="1"/>
+  <text x="78" y="1414" fill="#68726c" font-family="DejaVu Sans, sans-serif" font-size="17" letter-spacing="2">ДЕМО-ПРИМЕР</text>
+  <text x="1122" y="1414" text-anchor="end" fill="#68726c" font-family="DejaVu Sans, sans-serif" font-size="17">Текст и визуальная концепция</text>
+</svg>
